@@ -22,7 +22,9 @@ h1,h2,p{margin:0}
 @media(prefers-reduced-motion:reduce){.card{animation:none}}
 .brand{display:flex;align-items:center;gap:10px;color:var(--mute);font-size:14px;font-weight:500}
 .dot{width:5px;height:5px;border-radius:50%;background:var(--gold)}
-.name{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-top:18px}
+.id{display:flex;align-items:center;gap:clamp(14px,2.5vw,24px);margin-top:20px}
+.avatar{flex:none;width:clamp(80px,11vw,112px);height:clamp(80px,11vw,112px);border-radius:50%;object-fit:cover;border:3px solid var(--gold);box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.name{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px}
 .name h1{font-size:clamp(48px,7vw,80px);line-height:1.02;font-weight:900;letter-spacing:.04em}
 .name span{font-size:16px;color:var(--mute)}
 .title{font-size:clamp(30px,4vw,42px);font-weight:900;color:var(--gold);line-height:1.15;letter-spacing:.06em;margin-top:4px}
@@ -65,7 +67,10 @@ h1,h2,p{margin:0}
 <article class="card" aria-label="陳倚樂的名片">
   <div>
     <div class="brand"><span>INNORA</span><span class="dot"></span><span>AI 命盤</span></div>
-    <div class="name"><h1>陳倚樂</h1><span>牡羊座</span></div>
+    <div class="id">
+      <img class="avatar" src="avatar.jpg" alt="陳倚樂的大頭照" width="112" height="112">
+      <div class="name"><h1>陳倚樂</h1><span>牡羊座</span></div>
+    </div>
     <p class="title">果決減法匠</p>
     <p class="school">淡江大學 企業管理學系</p>
     <p class="lead">把複雜的事變簡單，說做就做。擅長提示工程與生活型 AI 流程企劃。</p>
